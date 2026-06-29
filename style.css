@@ -1,0 +1,227 @@
+/* ==========================================
+   GRIP
+   Part 2
+   Base Styling
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:"Inter",sans-serif;
+
+    background:#ffffff;
+
+    color:#111;
+
+    overflow-x:hidden;
+
+}
+
+
+/* ==========================
+   Navigation
+========================== */
+
+.navbar{
+
+    width:100%;
+
+    height:80px;
+
+    padding:0 8%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    background:rgba(255,255,255,.85);
+
+    backdrop-filter:blur(18px);
+
+    border-bottom:1px solid #ececec;
+
+    z-index:999;
+
+}
+
+.logo{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:2rem;
+
+    font-weight:700;
+
+    letter-spacing:6px;
+
+}
+
+.nav-links{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:45px;
+
+}
+
+.nav-links a{
+
+    text-decoration:none;
+
+    color:#111;
+
+    font-size:.95rem;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    opacity:.55;
+
+}
+
+.login-btn{
+
+    padding:12px 28px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:#111;
+
+    color:#fff;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.login-btn:hover{
+
+    transform:translateY(-2px);
+
+    background:#333;
+
+}
+/* SMOOTH SCROLL */
+html {
+  scroll-behavior: smooth;
+}
+
+/* HOVER ANIMATION FOR CARDS */
+.card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* BUTTON ANIMATION */
+button {
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  background: #111;
+  transform: scale(1.05);
+}
+
+/* SECTION SPACING IMPROVEMENT */
+.section {
+  padding: 80px 10%;
+}
+
+/* NAV LINK HOVER */
+nav ul li a {
+  position: relative;
+}
+
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: black;
+  transition: 0.3s;
+}
+
+nav ul li a:hover::after {
+  width: 100%;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 60px 20px;
+  }
+}
+/* DARK MODE */
+body.dark {
+  background: black;
+  color: white;
+}
+
+body.dark nav {
+  background: black;
+  color: white;
+}
+
+body.dark .card {
+  background: #111;
+  color: white;
+}
+
+body.dark button {
+  background: white;
+  color: black;
+}
+/* SMOOTHER EVERYTHING */
+* {
+  transition: background 0.3s ease, color 0.3s ease;
+}
